@@ -1,13 +1,14 @@
 import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
-        System.out.print("Enter name :");
+       
         Scanner sc = new Scanner(System.in);
-        String name = sc.nextLine().trim();
+        System.out.print("Enter temprature in 'celsius' :");
+        int celsius = Integer.parseInt(sc.nextLine().trim());
 
-        // Print the greeting lines
-      	System.out.println("Hello, " + name +"!");
-      	System.out.println("Welcome to programming!");
-        sc.close();
+        // Calculate fahrenheit
+				float fahrenheit = celsius * 9/5 + 32;
+        // Print the results
+        System.out.println(celsius + " Celsius = "+ fahrenheit + " Fahrenheit");
     }
 }

@@ -1,0 +1,4 @@
+Enter name :Emil
+Hello, Emil!
+Welcome to programming! 
+
