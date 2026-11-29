@@ -1,4 +1,2 @@
-Enter name :Emil
-Hello, Emil!
-Welcome to programming! 
-
+Enter a number :4
+Even
