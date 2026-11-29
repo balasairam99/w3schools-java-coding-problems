@@ -1,3 +1,2 @@
-Enter name : sairam
-Enter age : 27
-sairam can vote
+Enter score : 99
+A

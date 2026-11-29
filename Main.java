@@ -2,17 +2,23 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.print("Enter name : ");
-        String name = sc.nextLine();
-        System.out.print("Enter age : ");
-        int age = Integer.parseInt(sc.nextLine().trim());
+        System.out.print("Enter score : ");
+        int score = Integer.parseInt(sc.nextLine().trim());
 
-        // Check and print
-      	if(age >= 18){
-          System.out.print(name + " can vote");
+        // Print the grade
+      char ch;
+      	if(score >= 90){
+         ch = 'A';
+        }else if(score >= 80){
+          ch = 'B';
+          }else if(score >= 70){
+          	ch = 'C';
+        }else if(score >= 60){
+          ch = 'D';
         }else{
-          System.out.print(name + " cannot vote");
-        }
-        sc.close();
+          ch = 'F';
+          }
+      System.out.print(ch);
+      sc.close();
     }
 }
