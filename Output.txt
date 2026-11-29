@@ -1,4 +1,3 @@
-Enter first name : sai
-Enter last name : rAm
-Username: sairam
-Initials: SR
+Enter name : sairam
+Enter age : 27
+sairam can vote
