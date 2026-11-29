@@ -1,2 +1,4 @@
-Enter a number :4
-Even
+Enter first name : sai
+Enter last name : rAm
+Username: sairam
+Initials: SR
