@@ -1,22 +1,35 @@
 import java.util.Scanner;
+import java.lang.Math;
+
 public class Main {
-    
-
     public static void main(String[] args) {
-        //Sum of numbers
         Scanner sc = new Scanner(System.in);
-        System.out.println("Enter how many numbers you want to enter : ");
-        int n = Integer.parseInt(sc.nextLine().trim());
+        System.out.print("Enter the shape name : ");
+        String shape = sc.nextLine().trim();
 
-        // Read numbers and calculate sum
-			int sum = 0;	
-        for(int i = 1; i <= n; i++){
-            System.out.println("Enter number : ");
-         sum = sum + sc.nextInt();
+        // Read measurements and calculate area
+        double area = 0;
+		if(shape.equals("rectangle")){
+          System.out.print("Enter width of rectangle : ");
+          float width = sc.nextInt();
+          System.out.print("Enter height of rectangle : ");
+          float height = sc.nextInt();
+           area  = width * height;
+        } 
+        else if(shape.equals("triangle")){
+            System.out.print("Eneter base of the triangle : ");
+          	float base = sc.nextInt();
+            System.out.print("Enter height of triangle : ");
+          	float height = sc.nextInt();
+            area = base * height / 2;
         }
-        // Print the sum
-        System.out.print("Sum: " + sum);
-        sc.close();
+        else if(shape.equals("circle")){
+            System.out.print("Enter the radius of the circle : ");
+          float radius = sc.nextInt();
+          area = Math.PI * radius * radius;
+        }
+        // Print the area
+      System.out.format("Area: %.2f" ,area);
+      sc.close();
     }
-
 }
