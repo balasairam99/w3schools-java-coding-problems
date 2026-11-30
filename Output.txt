@@ -1,7 +1,6 @@
-Enter item name : apple
-Enter price of item5
-Enter quantity : 1
-Item: apple
-Price: $5.00
-Quantity: 1
-Total: $5.00
+Enter name : sai  
+Enter age : 44
+Enter city : tuni
+Name: sai
+Age: 44
+City: tuni
