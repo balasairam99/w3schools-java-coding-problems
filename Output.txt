@@ -1,3 +1,7 @@
-Enter the shape name : circle
-Enter the radius of the circle : 5
-Area: 78.54
+Enter item name : apple
+Enter price of item5
+Enter quantity : 1
+Item: apple
+Price: $5.00
+Quantity: 1
+Total: $5.00
