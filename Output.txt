@@ -1,2 +1,9 @@
-Enter a number : 0
-0! = 1
+Enter how many numbers you want to enter : 
+3
+Enter number : 
+1
+Enter number : 
+2
+Enter number : 
+5
+Sum: 8

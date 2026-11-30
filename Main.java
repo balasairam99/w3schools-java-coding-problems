@@ -1,23 +1,22 @@
 import java.util.Scanner;
 public class Main {
-    static long factorial(int n) {
-        // Return the factorial of n
-      	int fact = 1;
-        
-                  for(int i = 1; i <= n; i++){
-                    fact = fact*i;
-                  }
-            	    return fact;
-           
-    }
+    
 
     public static void main(String[] args) {
-        
+        //Sum of numbers
         Scanner sc = new Scanner(System.in);
-        System.out.print("Enter a number : ");
-        int num = Integer.parseInt(sc.nextLine().trim());
-        System.out.println(num + "! = " + factorial(num));
-       sc.close();
+        System.out.println("Enter how many numbers you want to enter : ");
+        int n = Integer.parseInt(sc.nextLine().trim());
+
+        // Read numbers and calculate sum
+			int sum = 0;	
+        for(int i = 1; i <= n; i++){
+            System.out.println("Enter number : ");
+         sum = sum + sc.nextInt();
+        }
+        // Print the sum
+        System.out.print("Sum: " + sum);
+        sc.close();
     }
 
 }
