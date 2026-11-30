@@ -1,6 +1,4 @@
-Enter name : sai  
-Enter age : 44
-Enter city : tuni
-Name: sai
-Age: 44
-City: tuni
+Enter first value : Hello
+Enter second value : World
+World
+Hello
