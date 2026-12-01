@@ -1,7 +1,5 @@
-Enter Width : 5
-Enter Height : 5
-*****
-*   *
-*   *
-*   *
-*****
+Enter a message : Hello!
+Enter number of times you want to print the message : 3
+Hello!
+Hello!
+Hello!
