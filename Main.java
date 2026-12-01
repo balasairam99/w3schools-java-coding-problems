@@ -1,16 +1,15 @@
 import java.util.Scanner;
+//Exchange rate
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.print("Enter a message : ");
-        String message = sc.nextLine().trim();
-        System.out.print("Enter number of times you want to print the message : ");
-        int n = Integer.parseInt(sc.nextLine().trim());
+        System.out.print("Enter the amount you want to exchange : ");
+        double amount = Double.parseDouble(sc.nextLine().trim());
+        System.out.print("Enter rate of exchange : ");
+        double rate = Double.parseDouble(sc.nextLine().trim());
 
-        // Print the message n times
-        for(int i = 1; i <= n; i++){
-          System.out.println(message);
-        }
+        // Calculate and print result
+        System.out.printf("Result: %.2f", amount*rate);
         sc.close();
     }
 }
