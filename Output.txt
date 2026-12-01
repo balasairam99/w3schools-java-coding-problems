@@ -1,4 +1,7 @@
-Enter first value : Hello
-Enter second value : World
-World
-Hello
+Enter Width : 5
+Enter Height : 5
+*****
+*   *
+*   *
+*   *
+*****
