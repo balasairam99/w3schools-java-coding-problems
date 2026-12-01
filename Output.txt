@@ -1,3 +1,3 @@
-Enter the amount you want to exchange : 100
-Enter rate of exchange : 0.85
-Result: 85.00
+Enter weight in KG: 77
+Enter height in meters: 1.8
+BMI: 23.8

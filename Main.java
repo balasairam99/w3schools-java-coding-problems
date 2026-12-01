@@ -1,15 +1,17 @@
 import java.util.Scanner;
-//Exchange rate
+//Currency Exchange Rate
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.print("Enter the amount you want to exchange : ");
-        double amount = Double.parseDouble(sc.nextLine().trim());
-        System.out.print("Enter rate of exchange : ");
-        double rate = Double.parseDouble(sc.nextLine().trim());
+        System.out.print("Enter weight in KG: ");
+        double weight = Double.parseDouble(sc.nextLine().trim());
+        System.out.print("Enter height in meters: ");
+        double height = Double.parseDouble(sc.nextLine().trim());
 
-        // Calculate and print result
-        System.out.printf("Result: %.2f", amount*rate);
-        sc.close();
+        // Calculate and print BMI
+        double BMI = weight/ (height * height);
+      
+         System.out.printf("BMI: %.1f",BMI); 
+         sc.close();
     }
 }
