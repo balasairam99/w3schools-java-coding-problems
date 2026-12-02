@@ -1,3 +1,4 @@
-Enter total amount : 55
-Enter number of persons to split the bill : 2
-Each pays: 27.50
+Enter threee digit number : 145
+Hundreds: 1
+Tens: 4
+Ones: 5
