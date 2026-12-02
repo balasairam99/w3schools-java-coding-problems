@@ -1,18 +1,20 @@
 import java.util.Scanner;
-//Simple Calculator
+//Discount Price
 public class Main {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        System.out.print("Enter a value : ");
-        int a = Integer.parseInt(sc.nextLine().trim());
-        System.out.print("Enter b value : ");
-        int b = Integer.parseInt(sc.nextLine().trim());
+       Scanner sc = new Scanner(System.in);
+       System.out.print("Enter price : ");
+        
+        double price = Double.parseDouble(sc.nextLine().trim());
+        System.out.print("Enter discout percentage : ");
+        int discountPercent = Integer.parseInt(sc.nextLine().trim());
 
-        // Print the four operations
-      	System.out.printf(a +" + " + b + " = %d%n" ,a+b);
-      	System.out.printf(a +" - " + b + " = %d%n" ,a-b);
-      	System.out.println(a +" * " + b + " = " +a*b);
-      	System.out.println(a +" / " + b + " = " +a/b);
+        // Calculate discount and final price
+		double discount = price * discountPercent/100;
+      	double finalPrice = price - discount;
+        // Print results
+      System.out.printf("Discount: %.2f%n" , discount);
+      System.out.printf("Final price: %.2f" , finalPrice);
         sc.close();
     }
 }
