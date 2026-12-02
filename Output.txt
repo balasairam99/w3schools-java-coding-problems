@@ -1,4 +1,3 @@
-Enter price : 5
-Enter discout percentage : 2
-Discount: 0.10
-Final price: 4.90
+Enter total amount : 55
+Enter number of persons to split the bill : 2
+Each pays: 27.50
