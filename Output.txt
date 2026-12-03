@@ -1,3 +1,3 @@
 Enter a word : java
-JAVA
-Length: 4
+First : j 
+Last : a
