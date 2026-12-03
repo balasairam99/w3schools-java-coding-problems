@@ -1,2 +1,3 @@
-Enter a sentence : I love java
-3 words
+Enter a word : java
+JAVA
+Length: 4
