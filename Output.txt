@@ -1,3 +1,2 @@
-Enter age : 5
-Child
-$5
+Enter a number : 55
+Positive

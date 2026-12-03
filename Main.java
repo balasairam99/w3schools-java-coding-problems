@@ -2,26 +2,19 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
       Scanner sc = new Scanner(System.in);
-      System.out.print("Enter age : ");
-      int age = Integer.parseInt(sc.nextLine().trim());
+        System.out.print("Enter a number : ");
+        int n = Integer.parseInt(sc.nextLine().trim());
 
-        // Determine ticket type and price
-      	String str;
-      	int price;
-				if(age < 12) {
-          str = "Child";
-          price = 5;
-        }else if(age >= 12 && age < 65){
-          str = "Adult";
-          price = 15;
+        // Check and print
+      	String num ;
+      	if(n < 0){
+          num = "Negative";
+        }else if(n == 0){
+          num = "Zero";
         }else{
-					 str = "Senior";
-          price = 8;
+          num = "Positive";
         }
-        // Print results
-      System.out.println(str);
-      System.out.print("$" + price);
-      
+       System.out.print(num);
       
         sc.close();
      
