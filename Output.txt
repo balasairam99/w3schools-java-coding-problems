@@ -1,3 +1,4 @@
-Enter a word : ha
-Enter number of time word to be printed3
-hahaha
+Enter number to check the range : 15
+Enter low range value : 10
+Enter high range value : 20
+In range
