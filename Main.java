@@ -7,9 +7,8 @@ public class Main {
         String sentence = sc.nextLine().trim();
 
         String[] word = sentence.split("\\s+");
-        for(int i = 0; i < word.length; i++){
-            System.out.println(word[i]);
-        }
+          System.out.println(word.length + " " + "words");
+      
       
         sc.close();
      

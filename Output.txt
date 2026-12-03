@@ -1,4 +1,2 @@
-Enter threee digit number : 145
-Hundreds: 1
-Tens: 4
-Ones: 5
+Enter a sentence : I love java
+3 words
