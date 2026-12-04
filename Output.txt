@@ -1,2 +1,6 @@
-Enter a number : 5
-Sum: 15
+Enter number : 5
+*
+**
+***
+****
+*****
