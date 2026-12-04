@@ -1,16 +1,23 @@
 import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
-       Scanner sc = new Scanner(System.in);
-       System.out.print("Enter number : ");
+      Scanner sc = new Scanner(System.in);
         int n = Integer.parseInt(sc.nextLine().trim());
 
-        // Count down from n to 1
-				for(int i = n; i >= 1; i--){
-          System.out.println(i);
-        }
-        // Print Go!
-      System.out.print("Go!");
+        // Loop from 1 to n
+      
+      for(int i = 1; i <= n; i++){
+          if(i % 3 == 0 && i % 5 == 0){
+            System.out.println("FizzBuzz");
+          }else if(i % 3 == 0){
+            System.out.println("Fizz");
+          }else if(i % 5 == 0){
+            System.out.println("Buzz");
+            }else{
+            System.out.println(i);
+          }
+         
+      }
       sc.close();
     }
 }

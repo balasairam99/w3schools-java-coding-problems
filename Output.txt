@@ -1,7 +1,6 @@
-Enter number : 5
 5
-4
-3
-2
 1
-Go!
+2
+Fizz
+4
+Buzz
