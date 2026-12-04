@@ -1,2 +1,4 @@
-Enter a number : 55
-Positive
+Enter 'a' value : 5
+Enter 'b' value : 4
+Enter 'c' value : 3
+Smallest: 3
