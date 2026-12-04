@@ -1,4 +1,7 @@
-Enter 'a' value : 5
-Enter 'b' value : 4
-Enter 'c' value : 3
-Smallest: 3
+Enter number : 5
+5
+4
+3
+2
+1
+Go!
