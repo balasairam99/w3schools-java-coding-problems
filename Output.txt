@@ -1,3 +1,5 @@
-Enter base value : 5
-Ente exponentation : 3
-Result: 125
+Enter total number of values to print : 3
+Enter value : 5
+Enter value : 4
+Enter value : 6
+Average: 5.0
