@@ -1,21 +1,25 @@
 import java.util.Scanner;
-
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.print("Enter total number of values to print : ");
+        System.out.print("Enter the size of an array : ");
         int n = Integer.parseInt(sc.nextLine().trim());
+        int[] numbers = new int[n];
+        for (int i = 0; i < n; i++){
+            System.out.print("Enter a value : ");
+            numbers[i] = Integer.parseInt(sc.nextLine().trim());
+        } 
+        System.out.print("Enter the target number : ");
+        int target = Integer.parseInt(sc.nextLine().trim());
 
-        // Read scores and calculate average
-        double sum = 0;
-		  for(int i = 1; i <= n; i++){
-          System.out.print("Enter value : "); 
-          double score = Integer.parseInt(sc.nextLine().trim());
-          sum+=score;
+        // Count and print
+      	int sum = 0;
+      	for(int i = 0; i < n; i++){
+          if(numbers[i] == target){
+            sum+=1;
+          }
         }
-      	double result = sum/n;
-        // Print the average
-        System.out.format("Average: %.1f",result);
-        sc.close();
+      	System.out.print("Count: " + sum);
+      sc.close();
     }
 }

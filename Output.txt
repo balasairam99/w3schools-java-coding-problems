@@ -1,5 +1,8 @@
-Enter total number of values to print : 3
-Enter value : 5
-Enter value : 4
-Enter value : 6
-Average: 5.0
+Enter the size of an array : 5
+Enter a value : 4
+Enter a value : 3
+Enter a value : 4
+Enter a value : 3
+Enter a value : 2
+Enter the target number : 4
+Count: 2
