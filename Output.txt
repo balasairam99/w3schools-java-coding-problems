@@ -1,6 +1,5 @@
-Enter number : 5
-*
-**
-***
-****
-*****
+Enter bill amount : 50
+Enter tip percentage : 5
+Bill: $50.00
+Tip: $2.50
+Total: $52.50
