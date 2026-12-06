@@ -1,3 +1,2 @@
-Enter first number : 5
-Enter second number : -9
-Difference: 14
+Enter a floating point number : 3.4
+Rounded: 3
