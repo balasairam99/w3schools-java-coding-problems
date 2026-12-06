@@ -1,8 +1,8 @@
-Enter the size of an array : 5
-Enter a value : 4
-Enter a value : 3
-Enter a value : 4
-Enter a value : 3
-Enter a value : 2
-Enter the target number : 4
-Count: 2
+Enter number of values in an array :5
+Enter value : 8
+Enter value : 2
+Enter value : 9
+Enter value : 4
+Enter value : 1
+Min: 1
+Max: 9
