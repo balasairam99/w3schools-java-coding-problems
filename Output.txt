@@ -1,2 +1,2 @@
-Enter total seconds : 3675
-1h 1m 15s
+Enter a sentence : I love You
+You love I
