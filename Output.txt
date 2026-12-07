@@ -1,2 +1,2 @@
-Enter Year : 2000
-Year is : Leap year
+Enter number : 9
+Invalid
