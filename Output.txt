@@ -1,2 +1,2 @@
-Enter a floating point number : 3.4
-Rounded: 3
+Enter Year : 2000
+Year is : Leap year
