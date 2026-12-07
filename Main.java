@@ -1,40 +1,29 @@
 import java.util.Scanner;
+
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.print("Enter number : ");
-         int day = Integer.parseInt(sc.nextLine().trim());
+        System.out.print("Enter side 1 : ");
+        int a = Integer.parseInt(sc.nextLine().trim());
+        System.out.print("Enter side 2 : ");
+        int b = Integer.parseInt(sc.nextLine().trim());
+        System.out.print("Enter side 3 : ");
+        int c = Integer.parseInt(sc.nextLine().trim());
 
-        // Print the day name
-      String str;
-      switch(day){
-          case 1:{
-            str = "Monday";
-            break;
-          }case 2:{
-            str = "Tuesday";
-            break;
-          } case 3: {
-            str = "Wednesday";
-            break;
-          }case 4:{
-            str = "Thursday";
-            break;
-          } case 5: {
-            str = "Friday";
-            break;
-          } case 6: {
-            str = "Saturday";
-            break;
-          } case 7:{
-            str = "Sunday";
-            break;
-          }default: {
-            str = "Invalid";
+        // Classify and print
+      	if((a+b > c) && (b+c > a) && (c+a >b)){
+    	    if((a==b) && (b==c) && (c==a)){
+            System.out.print("Equilateral");
           }
-      } 
-      System.out.print(str);
-
+          else if((a==b )|| (b==c) ||(c==a)){
+            System.out.print("Isosceles");
+          }
+          else if((a!=b) && (b!=c) && (c!=a)){
+            System.out.print("Scalene");
+          }
+        }else{
+          System.out.print("Not a triangle");
+        }
         sc.close();
     }
 }
