@@ -1,2 +1,2 @@
-Enter a sentence : I love You
-You love I
+Enter word : madam
+Yes

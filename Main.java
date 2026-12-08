@@ -1,20 +1,18 @@
 import java.util.Scanner;
-
+//Palindrome or Not
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.print("Enter a sentence : ");
-        String sentence = sc.nextLine().trim();
+        System.out.print("Enter word : ");
+        String word = sc.nextLine().trim().toLowerCase();
+        String rev = new StringBuilder(word).reverse().toString();
 
-        // Reverse the words and print
-        String[] words = sentence.split(" ");
-   			for(int i = words.length - 1; i >= 0; i--){
-          System.out.print(words[i]);
-          if(i > 0){
-            System.out.print(" ");
-          }
-        }
-        sc.close();
       
+      	if(word.equals(rev)){
+          System.out.print("Yes");
+        }else{
+          System.out.print("No");
+        }
+     sc.close();
     }
 }
