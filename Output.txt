@@ -1,2 +1,2 @@
-Enter word : madam
-Yes
+java
+Vowels: 2
