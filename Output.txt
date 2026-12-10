@@ -1,2 +1,2 @@
-java
-Vowels: 2
+Enter a sentence : java coding program
+Java Coding Program
