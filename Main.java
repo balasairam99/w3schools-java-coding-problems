@@ -6,13 +6,13 @@ public class Main {
         System.out.print("Enter a number : ");
         int n = Integer.parseInt(sc.nextLine().trim());
 
-        // Calculate digit sum and print
-      	int sum = 0;
-      	while(n > 0){
-          sum +=n%10;
-          n = n/10;
+        // Print the number pyramid
+      	for(int i = 1; i <= n; i++){
+          for(int j = 1; j <= i; j++){
+            System.out.print(j + " ");
+          }
+          System.out.println();
         }
-      System.out.print("Digit sum: " + sum);
-    sc.close();
+        sc.close();
     }
 }
