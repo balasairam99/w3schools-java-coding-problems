@@ -1,21 +1,21 @@
 import java.util.Scanner;
+
 public class Main {
     public static void main(String[] args) {
-       //Sentence into Title Case
-       Scanner sc = new Scanner(System.in);
-       System.out.print("Enter a sentence : ");
-       String sentence = sc.nextLine().trim();
-       StringBuilder sb = new StringBuilder();
-      String[] words = sentence.split(" ");
-       for(int i = 0; i < words.length; i++){
-        String word = words[i];
-        sb.append(Character.toUpperCase(word.charAt(0))).append(word.substring(1));
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter word : ");
+        String text = sc.nextLine();
+        StringBuilder result = new StringBuilder();
 
-        if(i < words.length - 1){
-          sb.append(" ");
+        if(text.length() > 1){
+            result.append(text.charAt(0));
+            for(int i = 1; i < text.length(); i++){
+                if(text.charAt(i) != text.charAt(i-1)){
+                    result.append(text.charAt(i));
+                }
+            }
         }
-       }
-      System.out.print(sb);
-      sc.close();
+        System.out.print(result);
+        sc.close();
     }
 }

@@ -1,2 +1,2 @@
-Enter a sentence : java coding program
-Java Coding Program
+Enter word : apple
+aple
