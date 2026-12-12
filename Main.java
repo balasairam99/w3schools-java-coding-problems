@@ -3,16 +3,24 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.print("Enter a number : ");
-        int n = Integer.parseInt(sc.nextLine().trim());
+        System.out.print("Enter collatz number : ");
+        long n = Long.parseLong(sc.nextLine().trim());
 
-        // Print the number pyramid
-      	for(int i = 1; i <= n; i++){
-          for(int j = 1; j <= i; j++){
-            System.out.print(j + " ");
+        // Count steps to reach 1
+      int count = 0;
+      if(n > 0){
+  
+        while(n!=1){
+          count+=1;
+          if(n % 2 == 0){
+            n = n/2;
+            
+          }else{
+            n = (n * 3) + 1;
           }
-          System.out.println();
-        }
-        sc.close();
-    }
+        } 
+      }
+      System.out.print("Steps: " + count);
+      sc.close();
+     }
 }
