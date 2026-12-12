@@ -1,2 +1,2 @@
-Enter word : apple
-aple
+Enter a sentence : I love java programming language
+programming
