@@ -1,2 +1,4 @@
-Enter a sentence : I love java programming language
-programming
+Enter role : admin
+Enter age : 2
+Enter membership : no
+Access granted
