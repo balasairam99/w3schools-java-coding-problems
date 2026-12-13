@@ -1,26 +1,27 @@
+
+
 import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.print("Enter collatz number : ");
-        long n = Long.parseLong(sc.nextLine().trim());
+        System.out.print("Enter a number : ");
+        int n = Integer.parseInt(sc.nextLine().trim());
 
-        // Count steps to reach 1
-      int count = 0;
-      if(n > 0){
-  
-        while(n!=1){
-          count+=1;
-          if(n % 2 == 0){
-            n = n/2;
-            
-          }else{
-            n = (n * 3) + 1;
-          }
-        } 
+        // Check if prime and print
+      boolean isPrime = true;
+      for(int i = 2; i * i <= n; i++){
+        if(n % i == 0){
+          isPrime = false;
+          break;
+        }
       }
-      System.out.print("Steps: " + count);
+      if(isPrime){
+        System.out.print("Prime");
+      }else{
+        System.out.print("Not prime");
+      }
+      
       sc.close();
-     }
+    }
 }

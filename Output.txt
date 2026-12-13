@@ -1,2 +1,2 @@
-Enter collatz number : 27
-Steps: 111
+Enter a number : 9
+Not prime
