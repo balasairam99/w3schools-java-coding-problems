@@ -1,21 +1,36 @@
 import java.util.Scanner;
 
 public class Main {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int n = Integer.parseInt(sc.nextLine().trim());
+    static boolean isPalindrome(String word) {
 
-        // Reverse and print
+        // Return true if word is a palindrome
+      String reverse = "";
       
-      int reverse = 0;
-      while(n > 0){
-        reverse = reverse * 10 +( n % 10); 
-        n = n / 10; 
+      for(int i = word.length() - 1; i >= 0; i--){
+        reverse+=word.charAt(i);
       }
-      System.out.print(reverse);
+      if(word.equals(reverse)){
+        return true;
+      }else{
+        return false;
+      }
       
-      sc.close();
-      	
       
     }
+  public static void main(String[] args){
+    
+    Scanner sc = new Scanner(System.in);
+    System.out.print("Enter a word : ");
+    String word = sc.nextLine().toLowerCase();
+    
+    
+    
+    if(isPalindrome(word)){
+      System.out.print("Yes");
+    }else{
+      System.out.print("No");
+    }
+    sc.close();
+    
+  }
 }
