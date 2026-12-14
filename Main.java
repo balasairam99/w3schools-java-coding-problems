@@ -1,36 +1,27 @@
 import java.util.Scanner;
 
 public class Main {
-    static boolean isPalindrome(String word) {
+    static int minOfThree(int a, int b, int c) {
+        // Return the smallest of the three numbers
+      	int min = a;
+      	if(b < min){
+          min = b;
+        }
+      	if(c < min){
+          min = c;
+        }
+        return min;
+    }
 
-        // Return true if word is a palindrome
-      String reverse = "";
-      
-      for(int i = word.length() - 1; i >= 0; i--){
-        reverse+=word.charAt(i);
-      }
-      if(word.equals(reverse)){
-        return true;
-      }else{
-        return false;
-      }
-      
-      
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter number : ");
+        int a = Integer.parseInt(sc.nextLine().trim());
+        System.out.print("Enter number : ");
+        int b = Integer.parseInt(sc.nextLine().trim());
+        System.out.print("Enter number : ");
+        int c = Integer.parseInt(sc.nextLine().trim());
+        System.out.println("Min: " + minOfThree(a, b, c));
+        sc.close();
     }
-  public static void main(String[] args){
-    
-    Scanner sc = new Scanner(System.in);
-    System.out.print("Enter a word : ");
-    String word = sc.nextLine().toLowerCase();
-    
-    
-    
-    if(isPalindrome(word)){
-      System.out.print("Yes");
-    }else{
-      System.out.print("No");
-    }
-    sc.close();
-    
-  }
 }
