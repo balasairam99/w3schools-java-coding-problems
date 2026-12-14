@@ -1,4 +1,2 @@
-Enter number : 3
-Enter number : 9
-Enter number : 8
-Min: 3
+Enter number : 5665
+Digits: 4

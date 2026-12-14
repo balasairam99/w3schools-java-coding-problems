@@ -1,27 +1,21 @@
 import java.util.Scanner;
 
 public class Main {
-    static int minOfThree(int a, int b, int c) {
-        // Return the smallest of the three numbers
-      	int min = a;
-      	if(b < min){
-          min = b;
+    static int countDigits(int n) {
+        // Return the number of digits in n
+      	int count = 0;
+      	while(n > 0){
+          n = n/10;
+          count++;
         }
-      	if(c < min){
-          min = c;
-        }
-        return min;
+        return count;
     }
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter number : ");
-        int a = Integer.parseInt(sc.nextLine().trim());
-        System.out.print("Enter number : ");
-        int b = Integer.parseInt(sc.nextLine().trim());
-        System.out.print("Enter number : ");
-        int c = Integer.parseInt(sc.nextLine().trim());
-        System.out.println("Min: " + minOfThree(a, b, c));
+        int n = Integer.parseInt(sc.nextLine().trim());
+        System.out.println("Digits: " + countDigits(n));
         sc.close();
     }
 }
