@@ -1,2 +1,2 @@
-Enter number : 5665
-Digits: 4
+Enter number : 5
+Sum: 15
